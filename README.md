@@ -157,21 +157,23 @@ Shanto-Mariam University of Creative Technology, Uttara, Dhaka, Bangladesh.
 - Writing – Original Draft
 - Writing – Review and Revision
 
-### Prof. Dr Kazi Abdul Mannan
+## Research Paper Published on SSRN
 
-**Department of Business Administration, Faculty of Business**
+I am pleased to share that my research paper, **"Perceived Ease of Use, Interactivity, and Learning Effectiveness in Zoom Environments: Evidence from University Students in Bangladesh,"** is now available on the Social Science Research Network (SSRN).
 
-Shanto-Mariam University of Creative Technology, Dhaka, Bangladesh.
+This research explores how perceived ease of use, interactivity, and teaching/social presence are associated with learning effectiveness in Zoom-based synchronous learning environments, focusing on university students in Bangladesh.
 
-**Research Contributions:**
-- Supervision
-- Conceptual Guidance
-- Methodology Oversight
-- Validation
-- Interpretation
-- Writing – Review and Editing
+The study draws on the Technology Acceptance Model (TAM) and the Community of Inquiry (CoI) framework and presents empirical findings based on 385 questionnaire responses.
 
-Both authors reviewed and approved the final manuscript.
+This research represents an important milestone in my academic journey and reflects my interest in educational technology, online learning, and technology acceptance.
+
+I would like to express my sincere gratitude to **Prof. Dr. Kazi Abdul Mannan** for his valuable guidance, supervision, and academic support throughout this research.
+
+**Read my research on SSRN:**
+
+https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=13402168
+
+#ResearchPublication #SSRN #EducationalTechnology #OnlineLearning #AcademicResearch #Bangladesh
 
 ## 📂 Repository Structure
 
